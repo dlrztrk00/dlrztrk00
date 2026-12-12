@@ -99,15 +99,6 @@ drwxr-xr-x   creative-coding/    small games & graphics (OpenGL / GLUT)
   <img src="https://img.shields.io/badge/iMovie-10150f?style=for-the-badge&logo=apple&logoColor=7fe08a">
 </p>
 
-**testing**
-<p>
-  <img src="https://img.shields.io/badge/Postman-10150f?style=for-the-badge&logo=postman&logoColor=7fe08a">
-  <img src="https://img.shields.io/badge/Cypress-10150f?style=for-the-badge&logo=cypress&logoColor=7fe08a">
-  <img src="https://img.shields.io/badge/Selenium-10150f?style=for-the-badge&logo=selenium&logoColor=7fe08a">
-  <img src="https://img.shields.io/badge/k6-10150f?style=for-the-badge&logo=k6&logoColor=7fe08a">
-  <img src="https://img.shields.io/badge/Insomnia-10150f?style=for-the-badge&logo=insomnia&logoColor=7fe08a">
-</p>
-
 **tools & environments**
 <p>
   <img src="https://img.shields.io/badge/Git-10150f?style=for-the-badge&logo=git&logoColor=7fe08a">
@@ -135,14 +126,6 @@ drwxr-xr-x   creative-coding/    small games & graphics (OpenGL / GLUT)
 
 <br>
 
-## `$ ls -la ./currently --building`
-
-<div align="center">
-<img src="assets/focus.svg" width="100%" alt="currently building panel" />
-</div>
-
-
-<br>
 
 ## `$ mail --to dilara`
 
